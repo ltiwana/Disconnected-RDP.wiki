@@ -1,1 +1,1 @@
-[Click here for instructions](https://github.com/ltiwana/Disconnected-RDP/wiki/Setup-Instructions)
+[Click here for setup instructions](https://github.com/ltiwana/Disconnected-RDP/wiki/Setup-Instructions)
