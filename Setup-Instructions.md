@@ -24,7 +24,7 @@ Dim adminuser As String
         adminuser = userid <---- make the change here
 
 ```
-**For the second change:** Update the Windows share path. Look for this text `\\FQDN-ServerName\sessionlogs\` and replace it with appropriate Windows shared path.
+**For the second change:** Update the Windows share path. Search for this text `\\FQDN-ServerName\sessionlogs\` and replace it with appropriate Windows shared path. You will find few lines to replace.
 Note: You will need to create windows share first if it's not already created.
 **Example:**
 ```
