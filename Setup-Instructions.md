@@ -1,8 +1,8 @@
 ### Requirements:
 * You need Visual Studio
-* Access to a server where you can schedule the script to run
-* Scheduled task needs to be run with AD read-only permissions and should be able to run Query User command on remote servers
-* You will need to create Windows share, or user an existing share with read-write permissions to the above-used account
+* Access to a server where you can schedule the scripts to run
+* Scheduled task needs to be run with AD read-only permissions, should be able to run Query User command and logoff on remote servers
+* You will need to create Windows share, or use an existing share with read-write permissions to the above-used account for scheduled tasks
 
 # Front-end changes in vb.net
 Following changes are required:
